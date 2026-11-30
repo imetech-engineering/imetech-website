@@ -652,6 +652,17 @@
   var googleReviewsByLang = {
     nl: [
       {
+        author: 'uMotion',
+        rating: 5,
+        publishedDate: '2026-11-30',
+        text: 'Op het moment dat het er bij ons even echt om spande, hielp Ivo ons uit de brand. Ik was zeer onder de indruk van zijn kennis (weliswaar als leek) en zijn professionaliteit. Zeker aan te bevelen voor kleinere, en waarschijnlijk ook grotere projecten op het gebied van elektronica.',
+        sourceType: 'google',
+        sourceLabel: 'Google Reviews',
+        sourceIcon: 'google',
+        sourceUrl: googleReviewsUrl,
+        publicationPermission: true
+      },
+      {
         author: 'Nando Kolk',
         rating: 5,
         publishedDate: '2025-09-26',
@@ -686,6 +697,17 @@
       }
     ],
     en: [
+      {
+        author: 'uMotion',
+        rating: 5,
+        publishedDate: '2026-11-30',
+        text: 'When things got really tight for us, Ivo got us out of a jam. I was very impressed by his knowledge (admittedly as a layman) and his professionalism. Definitely recommended for smaller, and probably larger, electronics projects too.',
+        sourceType: 'google',
+        sourceLabel: 'Google Reviews',
+        sourceIcon: 'google',
+        sourceUrl: googleReviewsUrl,
+        publicationPermission: true
+      },
       {
         author: 'Nando Kolk',
         rating: 5,
