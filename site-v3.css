@@ -623,3 +623,7 @@ html:not(.reveal-ready) :is(.reveal, .reveal-left, .reveal-right, .reveal-scale,
 
 /* stipjes, aansluitlijnen en de firmwarelijn tekent xplode.js nu in WebGL (loopt gelijk met het model); HTML-versies uit */
 .xp-label i, .xp-label em, .xp-fwlink { display: none !important; }
+
+/* Tekstlink in "Mijn verhaal" (link naar Proefserie) */
+.about-story p a { color: inherit; text-decoration: underline; text-decoration-color: var(--x-cyan); text-decoration-thickness: 2px; text-underline-offset: 3px; transition: color .25s ease-out, text-decoration-color .25s ease-out; }
+.about-story p a:hover, .about-story p a:focus-visible { color: var(--x-ink); text-decoration-color: var(--x-ink); }
