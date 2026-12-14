@@ -627,3 +627,9 @@ html:not(.reveal-ready) :is(.reveal, .reveal-left, .reveal-right, .reveal-scale,
 /* Tekstlink in "Mijn verhaal" (link naar Proefserie) */
 .about-story p a { color: inherit; text-decoration: underline; text-decoration-color: var(--x-cyan); text-decoration-thickness: 2px; text-underline-offset: 3px; transition: color .25s ease-out, text-decoration-color .25s ease-out; }
 .about-story p a:hover, .about-story p a:focus-visible { color: var(--x-ink); text-decoration-color: var(--x-ink); }
+
+/* Tekstlink in een sectie-intro (dienstpagina's) en in de werkwijze-kaarten op de homepage */
+.section-header p a { color: inherit; text-decoration: underline; text-decoration-color: var(--x-cyan); text-decoration-thickness: 2px; text-underline-offset: 3px; transition: color .25s ease-out, text-decoration-color .25s ease-out; }
+.section-header p a:hover, .section-header p a:focus-visible { color: var(--x-cyan); }
+.scard p a { color: inherit; text-decoration: underline; text-decoration-color: currentColor; text-decoration-thickness: 2px; text-underline-offset: 3px; transition: text-decoration-thickness .2s ease-out; }
+.scard p a:hover, .scard p a:focus-visible { text-decoration-thickness: 3px; }
